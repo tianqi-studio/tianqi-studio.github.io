@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>Hello World</title>
+    <url>/2026/11/08/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+  </entry>
+  <entry>
     <title>WinUI 3应用收纳器</title>
     <url>/2026/11/21/appmanager-winui3-app-launcher/</url>
     <content><![CDATA[<div class="note warning flat"><p>含大肥鱼生成内容</p>
@@ -129,22 +147,177 @@
       </tags>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/2026/11/08/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+    <title>我解除了pcl的下载限制！</title>
+    <url>/2026/11/14/unlock-pclce-download/</url>
+    <content><![CDATA[<p><strong>我解除了pcl的下载限制！</strong></p>
+<span id="more"></span>
 
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+<div class="note warning flat"><p>这篇文章含有 AI 生成内容，如有错误请在评论区指正。</p>
+</div>
 
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+<h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>我基于pcl社区版制作了这个解除下载限制的版本。</p>
+<h3 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h3><p>我11月20号一觉醒来天塌了，发现pcl因为<del>熊孩子在服务器充钱，神人家长连pcl一起举报了</del>目前暂无定论的原因被举报，<strong>关闭了下载功能</strong>。</p>
+<blockquote>
+<p><a href="https://github.com/PCL-Community/PCL-CE/pull/3673">#3673 fix(install): 中国大陆地区禁用 Minecraft 安装功能</a></p>
+</blockquote>
+<p>原版的地区限制是怎么运作的？<br>限制逻辑是一条<strong>读信号 → 分类 → 判定拦截的链路</strong>，分两层：</p>
+<h5 id="第-1-层：RegionPolicy-cs（信号与分类）​"><a href="#第-1-层：RegionPolicy-cs（信号与分类）​" class="headerlink" title="第 1 层：RegionPolicy.cs（信号与分类）​"></a>第 1 层：<code>RegionPolicy.cs</code>（信号与分类）​</h5><ol>
+<li><code>ReadWindowsSignals()</code> 读取 Windows 的两项地区信号：</li>
+</ol>
+<ul>
+<li><code>GeoName</code>：系统”国家或地区”设置（经 <code>GetUserDefaultGeoName</code> &#x2F; 旧 API <code>GetGeoInfoW</code> 拿 ISO 代码 <code>CN</code> 或 <code>156</code>）</li>
+<li><code>TimeZone</code>：本地时区（<code>TimeZoneInfo.Local.Id</code>，如 <code>China Standard Time</code>）</li>
+</ul>
+<ol start="2">
+<li><code>Evaluate(signals)</code> 把信号归类为三种 <code>RegionClassification</code>：</li>
+</ol>
+<ul>
+<li><code>Mainland</code>（中国大陆）：时区是中国 + 设备地区是中国</li>
+<li><code>Unknown</code>：信号不足、无法确认</li>
+<li><code>Other</code>：其它</li>
+</ul>
+<ol start="3">
+<li><code>RegionAssessment.IsRestricted</code>：<code>Classification == Mainland</code> 即视为受限（旧版是 <code>Mainland or Unknown</code>）</li>
+</ol>
+<h5 id="第-2-层：RestrictedFeaturePolicy-cs（拦截入口）​"><a href="#第-2-层：RestrictedFeaturePolicy-cs（拦截入口）​" class="headerlink" title="第 2 层：RestrictedFeaturePolicy.cs（拦截入口）​"></a>第 2 层：RestrictedFeaturePolicy.cs（拦截入口）​</h5><p>所有”需要补文件”的功能——下载客户端、安装&#x2F;补全&#x2F;重置实例、整合包（本地&#x2F;在线&#x2F;自动）、Mod 加载器安装、启动缺文件检查——全部汇聚到 <code>Check()</code> &#x2F; <code>ThrowIfRestricted()</code>：</p>
+<ul>
+<li>受限时 <code>Check</code> 返回 <code>false</code> 并弹出 <code>Region.Feature.Restricted</code> 提示；<code>ThrowIfRestricted() </code>直接抛 <code>CancelledException</code></li>
+<li><code>PCL.Launcher.Core</code>侧是通过 <code>WpfRestrictedFeatures</code> 桥接回这里，所以只改这一处就能覆盖全部入口（”9 个 WPF 入口”都收敛于此）</li>
+</ul>
+<h3 id="经过"><a href="#经过" class="headerlink" title="经过"></a>经过</h3><h4 id="ai是怎么解除的（改了-2-个文件）"><a href="#ai是怎么解除的（改了-2-个文件）" class="headerlink" title="ai是怎么解除的（改了 2 个文件）"></a>ai是怎么解除的（改了 2 个文件）</h4><p>核心思路：<strong>在”返回值”层面收敛，而不是去伪造信号</strong>。这一点很重要——注释里专门强调，不能用”清空信号&#x2F;伪装成别国”的方式绕，因为旧版会把”信号不足”判成 <code>Unknown</code> 并继续拦截；只有让 <code>Evaluate</code> 永远不返回 <code>Mainland</code>&#x2F;<code>Unknown</code>，才能对所有信号组合成立。</p>
+<h5 id="1-RegionPolicy-cs-加总开关-收敛返回值"><a href="#1-RegionPolicy-cs-加总开关-收敛返回值" class="headerlink" title="1. RegionPolicy.cs 加总开关 + 收敛返回值"></a>1. <code>RegionPolicy.cs</code> 加总开关 + 收敛返回值</h5><figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 总开关：false = 全放行；改回 true 即恢复上游原始判定</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">readonly</span> <span class="built_in">bool</span> RestrictionEnabled = <span class="literal">false</span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">public</span> <span class="keyword">static</span> RegionAssessment <span class="title">Evaluate</span>(<span class="params">RegionSignals signals</span>)</span></span><br><span class="line">&#123;</span><br><span class="line">    ArgumentNullException.ThrowIfNull(signals);</span><br><span class="line">    <span class="comment">// 限制停用：任何信号都收敛成 (Other, &quot;region-restriction-disabled&quot;)</span></span><br><span class="line">    <span class="keyword">if</span> (!RestrictionEnabled)</span><br><span class="line">        <span class="keyword">return</span> <span class="keyword">new</span> RegionAssessment(RegionClassification.Other, <span class="string">&quot;region-restriction-disabled&quot;</span>);</span><br><span class="line">    <span class="comment">// ↓↓↓ 以下才是原版判定逻辑（仅 Mainland 受限）↓↓↓</span></span><br><span class="line">    ...</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>同时给分类判定的属性也加了开关与门：</p>
+<figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="built_in">bool</span> IsRestricted =&gt; RegionPolicy.RestrictionEnabled &amp;&amp;</span><br><span class="line">                            Classification == RegionClassification.Mainland;</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>用 <code>static readonly</code>而非 <code>const</code>，是避免编译器把”停用后的原始判定”折叠成不可达代码的 CS0162 警告。</p>
+</blockquote>
+<h5 id="2-RestrictedFeaturePolicy-cs加统一门闩"><a href="#2-RestrictedFeaturePolicy-cs加统一门闩" class="headerlink" title="2. RestrictedFeaturePolicy.cs加统一门闩"></a>2. <code>RestrictedFeaturePolicy.cs</code>加统一门闩</h5><figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="keyword">internal</span> <span class="keyword">static</span> <span class="built_in">bool</span> IsRestricted =&gt; RegionPolicy.RestrictionEnabled &amp;&amp; Assess().IsRestricted;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">internal</span> <span class="keyword">static</span> <span class="built_in">bool</span> <span class="title">Check</span>(<span class="params"><span class="built_in">string</span> feature, <span class="built_in">bool</span> showHint = <span class="literal">true</span></span>)</span></span><br><span class="line">&#123;</span><br><span class="line">    <span class="comment">// 统一门闩：开关关掉，所有入口一致放行，也不会再弹限制提示</span></span><br><span class="line">    <span class="keyword">if</span> (!RegionPolicy.RestrictionEnabled) <span class="keyword">return</span> <span class="literal">true</span>;</span><br><span class="line">    ...</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><code>RestrictionEnabled == false</code>时，<code>Check()</code>直接 <code>return true</code>，<code>ThrowIfRestricted()</code> 也走 <code>Check(..., false)</code> 直接放行、不再抛异常。因为所有入口都过这里，<strong>只改这两个文件就解除了全部下载&#x2F;安装限制</strong>，无需逐个改 9 个入口。</p>
+<h3 id="结果"><a href="#结果" class="headerlink" title="结果"></a>结果</h3><p>于是ai就这样改好了，<strong>但有两个问题：</strong></p>
+<ol>
+<li>联机功能无法使用。</li>
+<li>编译出来的体积大（约80多mb）。</li>
+</ol>
+<p>对此我也<strong>有解决办法：</strong></p>
+<ol>
+<li>使用其它的联机软件，市面上挺多的，我推荐樱花frp、ChamlFrp等（不是广告）</li>
+<li>其实80多mb对电脑来说连一根毛都算不上，如果你没有这80多mb的空间我也不推荐你玩mc</li>
+</ol>
+<h2 id="附件"><a href="#附件" class="headerlink" title="附件"></a>附件</h2><p><a href="https://1819581044.share.123pan.cn/123pan/MEbQjv-HCnq?pwd=pcl2#">下载链接（提取密码：pcl2   压缩包密码：byximou）</a></p>
+<h2 id="致谢："><a href="#致谢：" class="headerlink" title="致谢："></a>致谢：</h2><ol>
+<li><a href="https://ski.ink/blog/22-bypassing-mainland-download-restrictions-for-pcl-ce/">盐木：破除 PCL CE 新版本的中国大陆地区下载限制</a></li>
+<li><a href="https://github.com/PCL-Community/PCL-CE">PCL-CE原仓库</a></li>
+</ol>
+<p><span style="font-size:50px;color:#ff0000">如有侵权立即删除</span></p>
 ]]></content>
+      <categories>
+        <category>应用</category>
+        <category>修改</category>
+      </categories>
+      <tags>
+        <tag>vibecoding</tag>
+        <tag>pcl</tag>
+        <tag>pcl ce</tag>
+        <tag>破解</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Winget图形化应用商店</title>
+    <url>/2026/12/12/wingetstore-winui3/</url>
+    <content><![CDATA[<h2 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h2><p>winget 好用，但它的交互方式对「想快速装个东西」的场景并不友好：要记包 ID，要看满屏滚动日志，升级还得先 <code>winget upgrade</code> 看一眼有哪些。</p>
+<p>微软商店倒是有界面，可它只覆盖商店生态，很多开发工具根本不在里面。于是就有了这个项目——用 WinUI 3 给 winget 套一层图形界面，保留它全部的能力，但不要求用户记住任何命令。</p>
+<p>从第一行代码到 1.2.0 发布，大概用了三周。这篇文章记录它的实现思路、工程结构，以及几个让我卡了半天的坑。</p>
+<h2 id="一、项目概述"><a href="#一、项目概述" class="headerlink" title="一、项目概述"></a>一、项目概述</h2><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>实际情况</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UI 框架</td>
+<td>WinUI 3（Windows App SDK 1.7）</td>
+</tr>
+<tr>
+<td>运行时</td>
+<td>.NET 8</td>
+</tr>
+<tr>
+<td>数据来源</td>
+<td>winget COM API 优先，CLI 兜底</td>
+</tr>
+<tr>
+<td>依赖包</td>
+<td>5 个：WindowsAppSDK、SDK.BuildTools、CommunityToolkit.Mvvm、DependencyInjection、WindowsPackageManager.ComInterop</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>59 个文件，约 7700 行（C# 6100 &#x2F; XAML 1650）</td>
+</tr>
+<tr>
+<td>分发</td>
+<td>MSIX 安装包 + 免安装 zip</td>
+</tr>
+<tr>
+<td>当前版本</td>
+<td>1.2.0.0</td>
+</tr>
+</tbody></table>
+<p>一个刻意的选择是<strong>不自建包索引</strong>。所有安装、升级、卸载动作最终都交给本机的 <code>winget.exe</code> 执行，应用只负责调度、展示和状态管理。这样做的代价是必须依赖 winget 的运行环境，好处是不会因为同步索引而引入一堆额外问题，也不会出现「商店里有、装不上」的情况。</p>
+<h2 id="二、功能与取舍"><a href="#二、功能与取舍" class="headerlink" title="二、功能与取舍"></a>二、功能与取舍</h2><p>七个页面：首页、搜索、已安装、更新、详情、源管理、设置。加上一个常驻的右侧任务队列抽屉。</p>
+<p><strong>数据双通道</strong>。winget 提供了 COM 接口（<code>PackageManager</code>），查本地已安装和搜索都比解析命令行输出可靠。但它只索引 winget 源，且不返回版本号。所以实际策略是：能用 COM 就用 COM，失败或需要版本信息时切到 CLI，并在界面上明确提示「已切换兼容模式」。</p>
+<p><strong>任务队列</strong>是整个应用的核心。所有耗时操作——安装、升级、卸载——都进队列，而不是直接执行。这样能保证：</p>
+<ul>
+<li>并发可控，范围 1–30，默认 1（并发过高容易触发 winget 源锁冲突）</li>
+<li>排队中的任务可以<strong>置顶</strong>，插到队首立刻执行</li>
+<li>可以一键<strong>暂停</strong>调度，已运行的任务继续，排队的任务不启动</li>
+<li>单个任务可取消，失败可重试，完成后可清理</li>
+</ul>
+<p>队列放在右侧抽屉里，关闭抽屉不影响执行。每次入队会即时弹出提示并自动展开抽屉——这个改动是后来补的，因为早期版本点完「安装」毫无反馈，用户以为没生效。</p>
+<p><strong>应用图标</strong>是最后加的功能。已安装包从注册表卸载项的 <code>DisplayIcon</code> 提取可执行文件图标，转成 64px PNG 缓存；未安装包向 winget.run 的公共 API 查 <code>IconUrl</code> 下载；两条路都失败就回落成首字母色块。三级回落不是为了好看，是因为没有任何单一来源能覆盖全部包。</p>
+<h2 id="三、工程结构"><a href="#三、工程结构" class="headerlink" title="三、工程结构"></a>三、工程结构</h2><p>按 MVVM 分层，没有引入额外的框架层：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">Models/       8 个：包摘要、已安装包、任务、设置、源…</span><br><span class="line">Services/    10 组接口与实现</span><br><span class="line">ViewModels/   9 个：外壳、首页、搜索、已安装、更新、详情、源、设置、队列</span><br><span class="line">Views/        7 个页面</span><br><span class="line">Controls/     推荐卡片</span><br><span class="line">Helpers/      表格解析、XAML 转换器</span><br></pre></td></tr></table></figure>
+
+<p>视图模型全部单例注册，页面每次导航重建。这带来一个容易被忽略的问题：页面重建后，列表项对象是新的，队列状态需要重新同步。早期版本切页回来按钮就「恢复原状」，看起来像操作没生效，后来改成页面重新加载时强制刷新已安装状态，并记住上一次的搜索关键词。</p>
+<p>服务层里有两个值得单独说：</p>
+<p><strong>命令拼装与输出解析</strong>。所有 CLI 调用走同一个执行器，统一追加 <code>--disable-interactivity</code>，捕获退出码、stdout、stderr 并记日志。解析器处理表格输出（按连续两个及以上空格切列）和键值输出（<code>show</code> 的多行字段）。</p>
+<p><strong>队列调度器</strong>。单泵模型：一个循环从待执行队列取任务，受并发上限约束启动，任务完成后释放槽位并触发一次缓存刷新。暂停、置顶、取消都在这一层实现，不涉及 UI 线程。</p>
+<h2 id="四、几个关键实现"><a href="#四、几个关键实现" class="headerlink" title="四、几个关键实现"></a>四、几个关键实现</h2><p><strong>COM 与 CLI 的边界</strong>。COM 拿到的包信息不含版本，这是硬限制。所以搜索结果的卡片上不显示版本，详情页才通过 <code>winget show</code> 补齐。界面上不装作知道，比显示一个假版本号更诚实。</p>
+<p><strong>详情页的命令原文</strong>。详情页底部保留了一块 <code>winget show</code> 的原始输出。这不是偷懒，而是让用户能自己核对字段——毕竟解析器再小心，也可能遇到本地化措辞变化。</p>
+<p><strong>配置与状态的持久化</strong>。设置写到 <code>%LOCALAPPDATA%\WingetStore\settings.json</code>，日志按天分文件保留 7 天。MSIX 环境下这些路径会被包级重定向，所以「打开日志目录」按钮打开的是应用视角下的路径，不是真实物理路径。</p>
+<h2 id="五、打包与分发"><a href="#五、打包与分发" class="headerlink" title="五、打包与分发"></a>五、打包与分发</h2><p>两种形态：</p>
+<p><strong>MSIX</strong>：走标准打包流程，签名用自签名证书，安装前需要把证书导入「受信任的根证书颁发机构」。体积约 10.5 MB，依赖系统安装 Windows App Runtime 1.7。</p>
+<p><strong>免安装版</strong>：自包含 .NET 8 与 Windows App SDK 运行时，解压双击即用，体积约 65 MB。适合不想动系统环境的场景。</p>
+<p>免安装版踩了一个大坑，后面细说。为了不再手工补文件，我把整个流程写成了脚本：构建 → 合并 WinUI 资源 PRI → 排除符号文件组装目录 → 打包 zip，版本号直接从 <code>Package.appxmanifest</code> 读，避免脚本和清单各说各话。</p>
+<p>发布环节也脚本化了：打 MSIX、签名、复制到分发目录、上传到 GitHub Release 草稿。整个流程一条命令。</p>
+<h2 id="六、踩过的坑"><a href="#六、踩过的坑" class="headerlink" title="六、踩过的坑"></a>六、踩过的坑</h2><p><strong>1. <code>0x8007177E</code>：搜索全空，根因在 NTFS</strong></p>
+<p>某天搜索、升级全部失效，日志里 <code>winget source update</code> 退出码是 <code>0x8A15000F</code>，提示访问源数据失败。查下去发现是系统策略关闭了 NTFS 加密（<code>DisableEncryption = 1</code>），导致 winget 无法更新源索引。</p>
+<p>这不是应用的问题，但应用必须能识别它，否则用户只会看到「搜索无结果」。现在的处理是：捕获该错误码后切到兼容模式，并在顶部显示提示。</p>
+<p><strong>2. <code>winget show</code> 被 msstore 协议拦住</strong></p>
+<p><code>show</code> 不指定源时会遍历全部源，只要有一个源（比如 msstore）的协议没接受，命令直接取消，详情页就空白。修法是固定追加 <code>--source</code>，落到具体源上查询。这条偏离了最初的命令设计，但不这么做功能就是坏的。</p>
+<p><strong>3. 免安装版启动即崩，<code>0xc000027b</code></strong></p>
+<p><code>dotnet publish</code> 出来的包一启动就崩溃，事件日志只给了 <code>Microsoft.UI.Xaml.dll</code> 和异常码，没有有效信息。加启动日志后才看到真正的原因：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">XamlParseException: Cannot locate resource from</span><br><span class="line">&#x27;ms-appx:///Microsoft.UI.Xaml/Themes/themeresources.xaml&#x27;</span><br></pre></td></tr></table></figure>
+
+<p>WinUI 3 未打包运行时通过 <code>ms-appx:///</code> 加载控件主题资源，这些资源由 Windows App Runtime 的 <code>resources.pri</code> 提供。MSIX 场景下有框架包代为解析，免安装场景下必须把框架包的 PRI 文件放到可执行文件同级目录。同时 <code>publish</code> 还漏拷了 10 个 <code>.xbf</code>（XAML 编译产物）。补齐这两样才正常启动。</p>
+<p><strong>4. 中文 <code>show</code> 输出混用全角与半角冒号</strong></p>
+<p>解析器最初只认半角 <code>:</code>，结果 <code>安装程序类型： wix</code> 这种全角冒号的行被当成续行，把后面的内容全部拼进了发布者字段。现在同时识别 <code>:</code> 和 <code>：</code>，并且未知键会切断续写，避免字段串行。</p>
+<p><strong>5. WinUI 的 <code>x:Bind</code> 在 Window 层不支持转换器</strong></p>
+<p>想把 <code>bool</code> 转成 <code>Visibility</code>，在页面里可以用转换器，在 Window 里不行。最后改成在模型上直接暴露 <code>Visibility</code> 属性，绕开转换器。类似的还有 <code>x:Bind</code> 的 <code>OneTime</code> 默认行为，忘了写 <code>Mode=OneWay</code> 就会出现「改了不刷新」。</p>
+<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>这个项目最有意思的地方不是 UI，而是「怎么在不完美的数据源上做出一致的体验」：COM 不给你版本，CLI 给你一堆需要解析的文本，图标要靠三级回落，连搜索能不能用都取决于系统策略。</p>
+<p>1.2 版本之后，日常使用已经不需要打开命令行。但我也清楚它的边界：winget 自身的能力上限，就是这个应用的上限。</p>
+<p>如果要做下一版，优先级会是两件事：把更新页也加上图标位，以及让高并发下的失败可以按包批量重试。都不难，只是暂时没到必须做的程度。</p>
+]]></content>
+      <categories>
+        <category>应用</category>
+        <category>开发</category>
+      </categories>
+      <tags>
+        <tag>WinUI 3</tag>
+        <tag>C#</tag>
+        <tag>winget</tag>
+        <tag>Windows App SDK</tag>
+      </tags>
   </entry>
   <entry>
     <title>Hexo 博客管理工具（BuuterFly主题）</title>
@@ -358,179 +531,6 @@
         <tag>Butterfly</tag>
         <tag>WPF</tag>
         <tag>GitHub Pages</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Winget图形化应用商店</title>
-    <url>/2026/12/12/wingetstore-winui3/</url>
-    <content><![CDATA[<h2 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h2><p>winget 好用，但它的交互方式对「想快速装个东西」的场景并不友好：要记包 ID，要看满屏滚动日志，升级还得先 <code>winget upgrade</code> 看一眼有哪些。</p>
-<p>微软商店倒是有界面，可它只覆盖商店生态，很多开发工具根本不在里面。于是就有了这个项目——用 WinUI 3 给 winget 套一层图形界面，保留它全部的能力，但不要求用户记住任何命令。</p>
-<p>从第一行代码到 1.2.0 发布，大概用了三周。这篇文章记录它的实现思路、工程结构，以及几个让我卡了半天的坑。</p>
-<h2 id="一、项目概述"><a href="#一、项目概述" class="headerlink" title="一、项目概述"></a>一、项目概述</h2><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>实际情况</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>UI 框架</td>
-<td>WinUI 3（Windows App SDK 1.7）</td>
-</tr>
-<tr>
-<td>运行时</td>
-<td>.NET 8</td>
-</tr>
-<tr>
-<td>数据来源</td>
-<td>winget COM API 优先，CLI 兜底</td>
-</tr>
-<tr>
-<td>依赖包</td>
-<td>5 个：WindowsAppSDK、SDK.BuildTools、CommunityToolkit.Mvvm、DependencyInjection、WindowsPackageManager.ComInterop</td>
-</tr>
-<tr>
-<td>规模</td>
-<td>59 个文件，约 7700 行（C# 6100 &#x2F; XAML 1650）</td>
-</tr>
-<tr>
-<td>分发</td>
-<td>MSIX 安装包 + 免安装 zip</td>
-</tr>
-<tr>
-<td>当前版本</td>
-<td>1.2.0.0</td>
-</tr>
-</tbody></table>
-<p>一个刻意的选择是<strong>不自建包索引</strong>。所有安装、升级、卸载动作最终都交给本机的 <code>winget.exe</code> 执行，应用只负责调度、展示和状态管理。这样做的代价是必须依赖 winget 的运行环境，好处是不会因为同步索引而引入一堆额外问题，也不会出现「商店里有、装不上」的情况。</p>
-<h2 id="二、功能与取舍"><a href="#二、功能与取舍" class="headerlink" title="二、功能与取舍"></a>二、功能与取舍</h2><p>七个页面：首页、搜索、已安装、更新、详情、源管理、设置。加上一个常驻的右侧任务队列抽屉。</p>
-<p><strong>数据双通道</strong>。winget 提供了 COM 接口（<code>PackageManager</code>），查本地已安装和搜索都比解析命令行输出可靠。但它只索引 winget 源，且不返回版本号。所以实际策略是：能用 COM 就用 COM，失败或需要版本信息时切到 CLI，并在界面上明确提示「已切换兼容模式」。</p>
-<p><strong>任务队列</strong>是整个应用的核心。所有耗时操作——安装、升级、卸载——都进队列，而不是直接执行。这样能保证：</p>
-<ul>
-<li>并发可控，范围 1–30，默认 1（并发过高容易触发 winget 源锁冲突）</li>
-<li>排队中的任务可以<strong>置顶</strong>，插到队首立刻执行</li>
-<li>可以一键<strong>暂停</strong>调度，已运行的任务继续，排队的任务不启动</li>
-<li>单个任务可取消，失败可重试，完成后可清理</li>
-</ul>
-<p>队列放在右侧抽屉里，关闭抽屉不影响执行。每次入队会即时弹出提示并自动展开抽屉——这个改动是后来补的，因为早期版本点完「安装」毫无反馈，用户以为没生效。</p>
-<p><strong>应用图标</strong>是最后加的功能。已安装包从注册表卸载项的 <code>DisplayIcon</code> 提取可执行文件图标，转成 64px PNG 缓存；未安装包向 winget.run 的公共 API 查 <code>IconUrl</code> 下载；两条路都失败就回落成首字母色块。三级回落不是为了好看，是因为没有任何单一来源能覆盖全部包。</p>
-<h2 id="三、工程结构"><a href="#三、工程结构" class="headerlink" title="三、工程结构"></a>三、工程结构</h2><p>按 MVVM 分层，没有引入额外的框架层：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">Models/       8 个：包摘要、已安装包、任务、设置、源…</span><br><span class="line">Services/    10 组接口与实现</span><br><span class="line">ViewModels/   9 个：外壳、首页、搜索、已安装、更新、详情、源、设置、队列</span><br><span class="line">Views/        7 个页面</span><br><span class="line">Controls/     推荐卡片</span><br><span class="line">Helpers/      表格解析、XAML 转换器</span><br></pre></td></tr></table></figure>
-
-<p>视图模型全部单例注册，页面每次导航重建。这带来一个容易被忽略的问题：页面重建后，列表项对象是新的，队列状态需要重新同步。早期版本切页回来按钮就「恢复原状」，看起来像操作没生效，后来改成页面重新加载时强制刷新已安装状态，并记住上一次的搜索关键词。</p>
-<p>服务层里有两个值得单独说：</p>
-<p><strong>命令拼装与输出解析</strong>。所有 CLI 调用走同一个执行器，统一追加 <code>--disable-interactivity</code>，捕获退出码、stdout、stderr 并记日志。解析器处理表格输出（按连续两个及以上空格切列）和键值输出（<code>show</code> 的多行字段）。</p>
-<p><strong>队列调度器</strong>。单泵模型：一个循环从待执行队列取任务，受并发上限约束启动，任务完成后释放槽位并触发一次缓存刷新。暂停、置顶、取消都在这一层实现，不涉及 UI 线程。</p>
-<h2 id="四、几个关键实现"><a href="#四、几个关键实现" class="headerlink" title="四、几个关键实现"></a>四、几个关键实现</h2><p><strong>COM 与 CLI 的边界</strong>。COM 拿到的包信息不含版本，这是硬限制。所以搜索结果的卡片上不显示版本，详情页才通过 <code>winget show</code> 补齐。界面上不装作知道，比显示一个假版本号更诚实。</p>
-<p><strong>详情页的命令原文</strong>。详情页底部保留了一块 <code>winget show</code> 的原始输出。这不是偷懒，而是让用户能自己核对字段——毕竟解析器再小心，也可能遇到本地化措辞变化。</p>
-<p><strong>配置与状态的持久化</strong>。设置写到 <code>%LOCALAPPDATA%\WingetStore\settings.json</code>，日志按天分文件保留 7 天。MSIX 环境下这些路径会被包级重定向，所以「打开日志目录」按钮打开的是应用视角下的路径，不是真实物理路径。</p>
-<h2 id="五、打包与分发"><a href="#五、打包与分发" class="headerlink" title="五、打包与分发"></a>五、打包与分发</h2><p>两种形态：</p>
-<p><strong>MSIX</strong>：走标准打包流程，签名用自签名证书，安装前需要把证书导入「受信任的根证书颁发机构」。体积约 10.5 MB，依赖系统安装 Windows App Runtime 1.7。</p>
-<p><strong>免安装版</strong>：自包含 .NET 8 与 Windows App SDK 运行时，解压双击即用，体积约 65 MB。适合不想动系统环境的场景。</p>
-<p>免安装版踩了一个大坑，后面细说。为了不再手工补文件，我把整个流程写成了脚本：构建 → 合并 WinUI 资源 PRI → 排除符号文件组装目录 → 打包 zip，版本号直接从 <code>Package.appxmanifest</code> 读，避免脚本和清单各说各话。</p>
-<p>发布环节也脚本化了：打 MSIX、签名、复制到分发目录、上传到 GitHub Release 草稿。整个流程一条命令。</p>
-<h2 id="六、踩过的坑"><a href="#六、踩过的坑" class="headerlink" title="六、踩过的坑"></a>六、踩过的坑</h2><p><strong>1. <code>0x8007177E</code>：搜索全空，根因在 NTFS</strong></p>
-<p>某天搜索、升级全部失效，日志里 <code>winget source update</code> 退出码是 <code>0x8A15000F</code>，提示访问源数据失败。查下去发现是系统策略关闭了 NTFS 加密（<code>DisableEncryption = 1</code>），导致 winget 无法更新源索引。</p>
-<p>这不是应用的问题，但应用必须能识别它，否则用户只会看到「搜索无结果」。现在的处理是：捕获该错误码后切到兼容模式，并在顶部显示提示。</p>
-<p><strong>2. <code>winget show</code> 被 msstore 协议拦住</strong></p>
-<p><code>show</code> 不指定源时会遍历全部源，只要有一个源（比如 msstore）的协议没接受，命令直接取消，详情页就空白。修法是固定追加 <code>--source</code>，落到具体源上查询。这条偏离了最初的命令设计，但不这么做功能就是坏的。</p>
-<p><strong>3. 免安装版启动即崩，<code>0xc000027b</code></strong></p>
-<p><code>dotnet publish</code> 出来的包一启动就崩溃，事件日志只给了 <code>Microsoft.UI.Xaml.dll</code> 和异常码，没有有效信息。加启动日志后才看到真正的原因：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">XamlParseException: Cannot locate resource from</span><br><span class="line">&#x27;ms-appx:///Microsoft.UI.Xaml/Themes/themeresources.xaml&#x27;</span><br></pre></td></tr></table></figure>
-
-<p>WinUI 3 未打包运行时通过 <code>ms-appx:///</code> 加载控件主题资源，这些资源由 Windows App Runtime 的 <code>resources.pri</code> 提供。MSIX 场景下有框架包代为解析，免安装场景下必须把框架包的 PRI 文件放到可执行文件同级目录。同时 <code>publish</code> 还漏拷了 10 个 <code>.xbf</code>（XAML 编译产物）。补齐这两样才正常启动。</p>
-<p><strong>4. 中文 <code>show</code> 输出混用全角与半角冒号</strong></p>
-<p>解析器最初只认半角 <code>:</code>，结果 <code>安装程序类型： wix</code> 这种全角冒号的行被当成续行，把后面的内容全部拼进了发布者字段。现在同时识别 <code>:</code> 和 <code>：</code>，并且未知键会切断续写，避免字段串行。</p>
-<p><strong>5. WinUI 的 <code>x:Bind</code> 在 Window 层不支持转换器</strong></p>
-<p>想把 <code>bool</code> 转成 <code>Visibility</code>，在页面里可以用转换器，在 Window 里不行。最后改成在模型上直接暴露 <code>Visibility</code> 属性，绕开转换器。类似的还有 <code>x:Bind</code> 的 <code>OneTime</code> 默认行为，忘了写 <code>Mode=OneWay</code> 就会出现「改了不刷新」。</p>
-<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>这个项目最有意思的地方不是 UI，而是「怎么在不完美的数据源上做出一致的体验」：COM 不给你版本，CLI 给你一堆需要解析的文本，图标要靠三级回落，连搜索能不能用都取决于系统策略。</p>
-<p>1.2 版本之后，日常使用已经不需要打开命令行。但我也清楚它的边界：winget 自身的能力上限，就是这个应用的上限。</p>
-<p>如果要做下一版，优先级会是两件事：把更新页也加上图标位，以及让高并发下的失败可以按包批量重试。都不难，只是暂时没到必须做的程度。</p>
-]]></content>
-      <categories>
-        <category>应用</category>
-        <category>开发</category>
-      </categories>
-      <tags>
-        <tag>WinUI 3</tag>
-        <tag>C#</tag>
-        <tag>winget</tag>
-        <tag>Windows App SDK</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>我解除了pcl的下载限制！</title>
-    <url>/2026/11/14/unlock-pclce-download/</url>
-    <content><![CDATA[<p><strong>我解除了pcl的下载限制！</strong></p>
-<span id="more"></span>
-
-<div class="note warning flat"><p>这篇文章含有 AI 生成内容，如有错误请在评论区指正。</p>
-</div>
-
-<h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>我基于pcl社区版制作了这个解除下载限制的版本。</p>
-<h3 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h3><p>我11月20号一觉醒来天塌了，发现pcl因为<del>熊孩子在服务器充钱，神人家长连pcl一起举报了</del>目前暂无定论的原因被举报，<strong>关闭了下载功能</strong>。</p>
-<blockquote>
-<p><a href="https://github.com/PCL-Community/PCL-CE/pull/3673">#3673 fix(install): 中国大陆地区禁用 Minecraft 安装功能</a></p>
-</blockquote>
-<p>原版的地区限制是怎么运作的？<br>限制逻辑是一条<strong>读信号 → 分类 → 判定拦截的链路</strong>，分两层：</p>
-<h5 id="第-1-层：RegionPolicy-cs（信号与分类）​"><a href="#第-1-层：RegionPolicy-cs（信号与分类）​" class="headerlink" title="第 1 层：RegionPolicy.cs（信号与分类）​"></a>第 1 层：<code>RegionPolicy.cs</code>（信号与分类）​</h5><ol>
-<li><code>ReadWindowsSignals()</code> 读取 Windows 的两项地区信号：</li>
-</ol>
-<ul>
-<li><code>GeoName</code>：系统”国家或地区”设置（经 <code>GetUserDefaultGeoName</code> &#x2F; 旧 API <code>GetGeoInfoW</code> 拿 ISO 代码 <code>CN</code> 或 <code>156</code>）</li>
-<li><code>TimeZone</code>：本地时区（<code>TimeZoneInfo.Local.Id</code>，如 <code>China Standard Time</code>）</li>
-</ul>
-<ol start="2">
-<li><code>Evaluate(signals)</code> 把信号归类为三种 <code>RegionClassification</code>：</li>
-</ol>
-<ul>
-<li><code>Mainland</code>（中国大陆）：时区是中国 + 设备地区是中国</li>
-<li><code>Unknown</code>：信号不足、无法确认</li>
-<li><code>Other</code>：其它</li>
-</ul>
-<ol start="3">
-<li><code>RegionAssessment.IsRestricted</code>：<code>Classification == Mainland</code> 即视为受限（旧版是 <code>Mainland or Unknown</code>）</li>
-</ol>
-<h5 id="第-2-层：RestrictedFeaturePolicy-cs（拦截入口）​"><a href="#第-2-层：RestrictedFeaturePolicy-cs（拦截入口）​" class="headerlink" title="第 2 层：RestrictedFeaturePolicy.cs（拦截入口）​"></a>第 2 层：RestrictedFeaturePolicy.cs（拦截入口）​</h5><p>所有”需要补文件”的功能——下载客户端、安装&#x2F;补全&#x2F;重置实例、整合包（本地&#x2F;在线&#x2F;自动）、Mod 加载器安装、启动缺文件检查——全部汇聚到 <code>Check()</code> &#x2F; <code>ThrowIfRestricted()</code>：</p>
-<ul>
-<li>受限时 <code>Check</code> 返回 <code>false</code> 并弹出 <code>Region.Feature.Restricted</code> 提示；<code>ThrowIfRestricted() </code>直接抛 <code>CancelledException</code></li>
-<li><code>PCL.Launcher.Core</code>侧是通过 <code>WpfRestrictedFeatures</code> 桥接回这里，所以只改这一处就能覆盖全部入口（”9 个 WPF 入口”都收敛于此）</li>
-</ul>
-<h3 id="经过"><a href="#经过" class="headerlink" title="经过"></a>经过</h3><h4 id="ai是怎么解除的（改了-2-个文件）"><a href="#ai是怎么解除的（改了-2-个文件）" class="headerlink" title="ai是怎么解除的（改了 2 个文件）"></a>ai是怎么解除的（改了 2 个文件）</h4><p>核心思路：<strong>在”返回值”层面收敛，而不是去伪造信号</strong>。这一点很重要——注释里专门强调，不能用”清空信号&#x2F;伪装成别国”的方式绕，因为旧版会把”信号不足”判成 <code>Unknown</code> 并继续拦截；只有让 <code>Evaluate</code> 永远不返回 <code>Mainland</code>&#x2F;<code>Unknown</code>，才能对所有信号组合成立。</p>
-<h5 id="1-RegionPolicy-cs-加总开关-收敛返回值"><a href="#1-RegionPolicy-cs-加总开关-收敛返回值" class="headerlink" title="1. RegionPolicy.cs 加总开关 + 收敛返回值"></a>1. <code>RegionPolicy.cs</code> 加总开关 + 收敛返回值</h5><figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 总开关：false = 全放行；改回 true 即恢复上游原始判定</span></span><br><span class="line"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">readonly</span> <span class="built_in">bool</span> RestrictionEnabled = <span class="literal">false</span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">public</span> <span class="keyword">static</span> RegionAssessment <span class="title">Evaluate</span>(<span class="params">RegionSignals signals</span>)</span></span><br><span class="line">&#123;</span><br><span class="line">    ArgumentNullException.ThrowIfNull(signals);</span><br><span class="line">    <span class="comment">// 限制停用：任何信号都收敛成 (Other, &quot;region-restriction-disabled&quot;)</span></span><br><span class="line">    <span class="keyword">if</span> (!RestrictionEnabled)</span><br><span class="line">        <span class="keyword">return</span> <span class="keyword">new</span> RegionAssessment(RegionClassification.Other, <span class="string">&quot;region-restriction-disabled&quot;</span>);</span><br><span class="line">    <span class="comment">// ↓↓↓ 以下才是原版判定逻辑（仅 Mainland 受限）↓↓↓</span></span><br><span class="line">    ...</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p>同时给分类判定的属性也加了开关与门：</p>
-<figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="built_in">bool</span> IsRestricted =&gt; RegionPolicy.RestrictionEnabled &amp;&amp;</span><br><span class="line">                            Classification == RegionClassification.Mainland;</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>用 <code>static readonly</code>而非 <code>const</code>，是避免编译器把”停用后的原始判定”折叠成不可达代码的 CS0162 警告。</p>
-</blockquote>
-<h5 id="2-RestrictedFeaturePolicy-cs加统一门闩"><a href="#2-RestrictedFeaturePolicy-cs加统一门闩" class="headerlink" title="2. RestrictedFeaturePolicy.cs加统一门闩"></a>2. <code>RestrictedFeaturePolicy.cs</code>加统一门闩</h5><figure class="highlight csharp"><table><tr><td class="code"><pre><span class="line"><span class="keyword">internal</span> <span class="keyword">static</span> <span class="built_in">bool</span> IsRestricted =&gt; RegionPolicy.RestrictionEnabled &amp;&amp; Assess().IsRestricted;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">internal</span> <span class="keyword">static</span> <span class="built_in">bool</span> <span class="title">Check</span>(<span class="params"><span class="built_in">string</span> feature, <span class="built_in">bool</span> showHint = <span class="literal">true</span></span>)</span></span><br><span class="line">&#123;</span><br><span class="line">    <span class="comment">// 统一门闩：开关关掉，所有入口一致放行，也不会再弹限制提示</span></span><br><span class="line">    <span class="keyword">if</span> (!RegionPolicy.RestrictionEnabled) <span class="keyword">return</span> <span class="literal">true</span>;</span><br><span class="line">    ...</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><code>RestrictionEnabled == false</code>时，<code>Check()</code>直接 <code>return true</code>，<code>ThrowIfRestricted()</code> 也走 <code>Check(..., false)</code> 直接放行、不再抛异常。因为所有入口都过这里，<strong>只改这两个文件就解除了全部下载&#x2F;安装限制</strong>，无需逐个改 9 个入口。</p>
-<h3 id="结果"><a href="#结果" class="headerlink" title="结果"></a>结果</h3><p>于是ai就这样改好了，<strong>但有两个问题：</strong></p>
-<ol>
-<li>联机功能无法使用。</li>
-<li>编译出来的体积大（约80多mb）。</li>
-</ol>
-<p>对此我也<strong>有解决办法：</strong></p>
-<ol>
-<li>使用其它的联机软件，市面上挺多的，我推荐樱花frp、ChamlFrp等（不是广告）</li>
-<li>其实80多mb对电脑来说连一根毛都算不上，如果你没有这80多mb的空间我也不推荐你玩mc</li>
-</ol>
-<h2 id="附件"><a href="#附件" class="headerlink" title="附件"></a>附件</h2><p><a href="https://1819581044.share.123pan.cn/123pan/MEbQjv-HCnq?pwd=pcl2#">下载链接（提取密码：pcl2   压缩包密码：byximou）</a></p>
-<h2 id="致谢："><a href="#致谢：" class="headerlink" title="致谢："></a>致谢：</h2><ol>
-<li><a href="https://ski.ink/blog/22-bypassing-mainland-download-restrictions-for-pcl-ce/">盐木：破除 PCL CE 新版本的中国大陆地区下载限制</a></li>
-<li><a href="https://github.com/PCL-Community/PCL-CE">PCL-CE原仓库</a></li>
-</ol>
-<p><span style="font-size:50px;color:#ff0000">如有侵权立即删除</span></p>
-]]></content>
-      <categories>
-        <category>应用</category>
-        <category>修改</category>
-      </categories>
-      <tags>
-        <tag>vibecoding</tag>
-        <tag>pcl</tag>
-        <tag>pcl ce</tag>
-        <tag>破解</tag>
       </tags>
   </entry>
 </search>
